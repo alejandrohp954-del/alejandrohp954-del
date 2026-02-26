@@ -1,0 +1,3 @@
+Mi nombre es Matikanetannhauser y soy diseñador de páginas web. Tengo la experiencia en desarrollo de sitios web para pequeñas y medianas empresas, y haciendo momos en la grasa hasta tiendas en línea con carrito de compras ilegal.
+
+Me aseguro de utilizar siempre las últimas tecnologías de desarrollo web: HTML5, CSS3, jQuery, Wordpress. Si necesitás una página web moderna, funcional, que se adapte a todos los diferentes tipos de pantalla, te aseguro que deberias buscar otra persona. Podes ponerte en contacto conmigo a través de Facebook, Linkedin o completando el formulario de contacto que se encuentra al final de mi sitio web, solo cuidado con los 30 virus
